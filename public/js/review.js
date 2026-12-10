@@ -20,6 +20,10 @@ try {
 
 const letters = ['A', 'B', 'C', 'D'];
 
+function escapeHtml(v) {
+  return String(v).replace(/[&<>"']/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+}
+
 function renderQuestionCard(item, index) {
   const card = document.createElement('div');
   card.className = 'card';
@@ -31,7 +35,7 @@ function renderQuestionCard(item, index) {
   const noAnswer = item.selected === null || item.selected === undefined;
   const isRight = !noAnswer && item.selected === item.correct;
   meta.innerHTML = `
-    <span class="mono">JAUTĀJUMS ${String(index + 1).padStart(2, '0')}</span>
+    <span class="mono">JAUTĀJUMS ${String(index + 1).padStart(2, '0')}${item.topic ? ` · ${escapeHtml(item.topic.toUpperCase())}` : ''}</span>
     <span class="mono" style="color:${noAnswer ? 'var(--muted)' : isRight ? 'var(--success)' : 'var(--error)'}">
       ${noAnswer ? 'NAV ATBILDĒTS' : isRight ? 'PAREIZI' : 'NEPAREIZI'}
     </span>

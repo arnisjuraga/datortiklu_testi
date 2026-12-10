@@ -1,0 +1,812 @@
+[
+  {
+    "q": "Kādu savienotāju izmanto standarta vara Ethernet kabeļa galā?",
+    "opts": [
+      "RJ11",
+      "RJ45",
+      "BNC",
+      "SC"
+    ],
+    "a": 1,
+    "topic": "Kabeļtests"
+  },
+  {
+    "q": "Ar ko STP kabelis atšķiras no UTP?",
+    "opts": [
+      "STP ir lētāks ražošanā",
+      "STP ir ekranēts pret elektromagnētiskiem traucējumiem",
+      "STP pārraida gaismu, nevis elektrību",
+      "STP nesatur vītus vadu pārus"
+    ],
+    "a": 1,
+    "topic": "Kabeļtests"
+  },
+  {
+    "q": "Kad tradicionāli izmantoja crossover kabeli?",
+    "opts": [
+      "Lai savienotu divas ierīces (piem., datoru ar datoru) tieši, bez komutatora (switch)",
+      "Lai savienotu divus komutatorus (switch) caur interneta pakalpojumu sniedzēju",
+      "Lai palielinātu pārraides ātrumu divas reizes",
+      "Optiskā tīkla maģistrāles izbūvei"
+    ],
+    "a": 0,
+    "topic": "Kabeļtests"
+  },
+  {
+    "q": "Kāda ir galvenā atšķirība starp \"straight-through\" un \"crossover\" kabeli?",
+    "opts": [
+      "Crossover kabelim ir cita veida spraudnis",
+      "Crossover kabelim raidīšanas un uztveršanas vadu pāri ir samainīti vietām",
+      "Straight-through kabeli izmanto tikai optikai",
+      "Crossover kabelis vienmēr ir īsāks"
+    ],
+    "a": 1,
+    "topic": "Kabeļtests"
+  },
+  {
+    "q": "Kāpēc optiskā šķiedra ir izturīgāka pret elektromagnētiskiem traucējumiem nekā vara kabelis?",
+    "opts": [
+      "Tā ir biezāka par vara kabeli",
+      "Tā pārraida datus kā gaismas impulsus, nevis elektriskus signālus",
+      "Tā vienmēr ir ekranēta ar metālu",
+      "Tā darbojas ar zemāku spriegumu"
+    ],
+    "a": 1,
+    "topic": "Kabeļtests"
+  },
+  {
+    "q": "Kāda ir galvenā atšķirība starp single-mode un multi-mode optisko šķiedru?",
+    "opts": [
+      "Single-mode paredzēta lielākiem attālumiem, ar šaurāku serdi un lāzera gaismas avotu",
+      "Multi-mode vienmēr ir ātrāka par single-mode",
+      "Single-mode izmanto tikai iekštelpu tīklos",
+      "Atšķirības starp tām praktiski nav"
+    ],
+    "a": 0,
+    "topic": "Kabeļtests"
+  },
+  {
+    "q": "Kāpēc Ethernet kabeļa iekšējie vadu pāri ir savīti (twisted pair)?",
+    "opts": [
+      "Lai kabelis būtu lokanāks",
+      "Lai samazinātu savstarpējos traucējumus (crosstalk)",
+      "Lai kabelis izturētu lielāku svaru",
+      "Estētisku apsvērumu dēļ"
+    ],
+    "a": 1,
+    "topic": "Kabeļtests"
+  },
+  {
+    "q": "Kas ir T568A un T568B?",
+    "opts": [
+      "Optiskās šķiedras pārraides standarti",
+      "Divi vadu sakārtojuma standarti RJ45 spraudnī",
+      "Wi-Fi šifrēšanas protokoli",
+      "Divi Cat kabeļu ražotāji"
+    ],
+    "a": 1,
+    "topic": "Kabeļtests"
+  },
+  {
+    "q": "Ko nozīmē PoE Ethernet kabeļa kontekstā?",
+    "opts": [
+      "Power over Ethernet — elektrības padevi kopā ar datiem",
+      "Ping over Ethernet — tīkla ātruma testu",
+      "Protocol over Ethernet — jaunu pārraides protokolu",
+      "Point of Entry — tīkla ieejas punktu"
+    ],
+    "a": 0,
+    "topic": "Kabeļtests"
+  },
+  {
+    "q": "Ko nozīmē saīsinājums \"UTP\"?",
+    "opts": [
+      "Unshielded Twisted Pair",
+      "Universal Transfer Protocol",
+      "Underground Telecom Path",
+      "Uniform Terminal Port"
+    ],
+    "a": 0,
+    "topic": "Kabeļtests"
+  },
+  {
+    "q": "Kura kabeļu kategorija tiek uzskatīta par praktisko minimumu stabilam 1 Gbps ātrumam 100 metru attālumā?",
+    "opts": [
+      "Cat3",
+      "Cat5",
+      "Cat5e",
+      "Cat8"
+    ],
+    "a": 2,
+    "topic": "Kabeļtests"
+  },
+  {
+    "q": "Kāds ir šis simbols?",
+    "image": "/img/elektrika/battery-multi.svg",
+    "opts": [
+      "Ampērmetrs",
+      "Antena",
+      "Baterija (1 elementa)",
+      "Baterija (vairāki elementi)",
+      "Barošanas avots",
+      "Buzzeris (pīkstulis)",
+      "Diode",
+      "Drošinātājs",
+      "Gaismas diode (LED)",
+      "Kondensators",
+      "Fotorezistors (LDR)",
+      "Mikrofons",
+      "Motors",
+      "Rezistors (taisnstūra simbols)",
+      "Rezistors (zigzag simbols)",
+      "Skaļrunis",
+      "Slēdzis",
+      "Spole",
+      "Transformators",
+      "Vads",
+      "Vadu krustojums (nesavienots)",
+      "Voltmetrs",
+      "Zemējums (GND)"
+    ],
+    "a": 3,
+    "topic": "Elektrības slēgumi",
+    "answerType": "dropdown"
+  },
+  {
+    "q": "Kāds ir šis simbols?",
+    "image": "/img/elektrika/speaker.svg",
+    "opts": [
+      "Ampērmetrs",
+      "Antena",
+      "Baterija (1 elementa)",
+      "Baterija (vairāki elementi)",
+      "Barošanas avots",
+      "Buzzeris (pīkstulis)",
+      "Diode",
+      "Drošinātājs",
+      "Gaismas diode (LED)",
+      "Kondensators",
+      "Fotorezistors (LDR)",
+      "Mikrofons",
+      "Motors",
+      "Rezistors (taisnstūra simbols)",
+      "Rezistors (zigzag simbols)",
+      "Skaļrunis",
+      "Slēdzis",
+      "Spole",
+      "Transformators",
+      "Vads",
+      "Vadu krustojums (nesavienots)",
+      "Voltmetrs",
+      "Zemējums (GND)"
+    ],
+    "a": 15,
+    "topic": "Elektrības slēgumi",
+    "answerType": "dropdown"
+  },
+  {
+    "q": "Kāds ir šis simbols?",
+    "image": "/img/elektrika/fuse.svg",
+    "opts": [
+      "Ampērmetrs",
+      "Antena",
+      "Baterija (1 elementa)",
+      "Baterija (vairāki elementi)",
+      "Barošanas avots",
+      "Buzzeris (pīkstulis)",
+      "Diode",
+      "Drošinātājs",
+      "Gaismas diode (LED)",
+      "Kondensators",
+      "Fotorezistors (LDR)",
+      "Mikrofons",
+      "Motors",
+      "Rezistors (taisnstūra simbols)",
+      "Rezistors (zigzag simbols)",
+      "Skaļrunis",
+      "Slēdzis",
+      "Spole",
+      "Transformators",
+      "Vads",
+      "Vadu krustojums (nesavienots)",
+      "Voltmetrs",
+      "Zemējums (GND)"
+    ],
+    "a": 7,
+    "topic": "Elektrības slēgumi",
+    "answerType": "dropdown"
+  },
+  {
+    "q": "Kāds ir šis simbols?",
+    "image": "/img/elektrika/diode.svg",
+    "opts": [
+      "Ampērmetrs",
+      "Antena",
+      "Baterija (1 elementa)",
+      "Baterija (vairāki elementi)",
+      "Barošanas avots",
+      "Buzzeris (pīkstulis)",
+      "Diode",
+      "Drošinātājs",
+      "Gaismas diode (LED)",
+      "Kondensators",
+      "Fotorezistors (LDR)",
+      "Mikrofons",
+      "Motors",
+      "Rezistors (taisnstūra simbols)",
+      "Rezistors (zigzag simbols)",
+      "Skaļrunis",
+      "Slēdzis",
+      "Spole",
+      "Transformators",
+      "Vads",
+      "Vadu krustojums (nesavienots)",
+      "Voltmetrs",
+      "Zemējums (GND)"
+    ],
+    "a": 6,
+    "topic": "Elektrības slēgumi",
+    "answerType": "dropdown"
+  },
+  {
+    "q": "Kāds ir šis simbols?",
+    "image": "/img/elektrika/ground.svg",
+    "opts": [
+      "Ampērmetrs",
+      "Antena",
+      "Baterija (1 elementa)",
+      "Baterija (vairāki elementi)",
+      "Barošanas avots",
+      "Buzzeris (pīkstulis)",
+      "Diode",
+      "Drošinātājs",
+      "Gaismas diode (LED)",
+      "Kondensators",
+      "Fotorezistors (LDR)",
+      "Mikrofons",
+      "Motors",
+      "Rezistors (taisnstūra simbols)",
+      "Rezistors (zigzag simbols)",
+      "Skaļrunis",
+      "Slēdzis",
+      "Spole",
+      "Transformators",
+      "Vads",
+      "Vadu krustojums (nesavienots)",
+      "Voltmetrs",
+      "Zemējums (GND)"
+    ],
+    "a": 22,
+    "topic": "Elektrības slēgumi",
+    "answerType": "dropdown"
+  },
+  {
+    "q": "Kāds ir šis simbols?",
+    "image": "/img/elektrika/ammeter.svg",
+    "opts": [
+      "Ampērmetrs",
+      "Antena",
+      "Baterija (1 elementa)",
+      "Baterija (vairāki elementi)",
+      "Barošanas avots",
+      "Buzzeris (pīkstulis)",
+      "Diode",
+      "Drošinātājs",
+      "Gaismas diode (LED)",
+      "Kondensators",
+      "Fotorezistors (LDR)",
+      "Mikrofons",
+      "Motors",
+      "Rezistors (taisnstūra simbols)",
+      "Rezistors (zigzag simbols)",
+      "Skaļrunis",
+      "Slēdzis",
+      "Spole",
+      "Transformators",
+      "Vads",
+      "Vadu krustojums (nesavienots)",
+      "Voltmetrs",
+      "Zemējums (GND)"
+    ],
+    "a": 0,
+    "topic": "Elektrības slēgumi",
+    "answerType": "dropdown"
+  },
+  {
+    "q": "Kāds ir šis simbols?",
+    "image": "/img/elektrika/voltmeter.svg",
+    "opts": [
+      "Ampērmetrs",
+      "Antena",
+      "Baterija (1 elementa)",
+      "Baterija (vairāki elementi)",
+      "Barošanas avots",
+      "Buzzeris (pīkstulis)",
+      "Diode",
+      "Drošinātājs",
+      "Gaismas diode (LED)",
+      "Kondensators",
+      "Fotorezistors (LDR)",
+      "Mikrofons",
+      "Motors",
+      "Rezistors (taisnstūra simbols)",
+      "Rezistors (zigzag simbols)",
+      "Skaļrunis",
+      "Slēdzis",
+      "Spole",
+      "Transformators",
+      "Vads",
+      "Vadu krustojums (nesavienots)",
+      "Voltmetrs",
+      "Zemējums (GND)"
+    ],
+    "a": 21,
+    "topic": "Elektrības slēgumi",
+    "answerType": "dropdown"
+  },
+  {
+    "q": "Kāds ir šis simbols?",
+    "image": "/img/elektrika/transformer.svg",
+    "opts": [
+      "Ampērmetrs",
+      "Antena",
+      "Baterija (1 elementa)",
+      "Baterija (vairāki elementi)",
+      "Barošanas avots",
+      "Buzzeris (pīkstulis)",
+      "Diode",
+      "Drošinātājs",
+      "Gaismas diode (LED)",
+      "Kondensators",
+      "Fotorezistors (LDR)",
+      "Mikrofons",
+      "Motors",
+      "Rezistors (taisnstūra simbols)",
+      "Rezistors (zigzag simbols)",
+      "Skaļrunis",
+      "Slēdzis",
+      "Spole",
+      "Transformators",
+      "Vads",
+      "Vadu krustojums (nesavienots)",
+      "Voltmetrs",
+      "Zemējums (GND)"
+    ],
+    "a": 18,
+    "topic": "Elektrības slēgumi",
+    "answerType": "dropdown"
+  },
+  {
+    "q": "Kāds ir šis simbols?",
+    "image": "/img/elektrika/microphone.svg",
+    "opts": [
+      "Ampērmetrs",
+      "Antena",
+      "Baterija (1 elementa)",
+      "Baterija (vairāki elementi)",
+      "Barošanas avots",
+      "Buzzeris (pīkstulis)",
+      "Diode",
+      "Drošinātājs",
+      "Gaismas diode (LED)",
+      "Kondensators",
+      "Fotorezistors (LDR)",
+      "Mikrofons",
+      "Motors",
+      "Rezistors (taisnstūra simbols)",
+      "Rezistors (zigzag simbols)",
+      "Skaļrunis",
+      "Slēdzis",
+      "Spole",
+      "Transformators",
+      "Vads",
+      "Vadu krustojums (nesavienots)",
+      "Voltmetrs",
+      "Zemējums (GND)"
+    ],
+    "a": 11,
+    "topic": "Elektrības slēgumi",
+    "answerType": "dropdown"
+  },
+  {
+    "q": "Kāds ir šis simbols?",
+    "image": "/img/elektrika/led.svg",
+    "opts": [
+      "Ampērmetrs",
+      "Antena",
+      "Baterija (1 elementa)",
+      "Baterija (vairāki elementi)",
+      "Barošanas avots",
+      "Buzzeris (pīkstulis)",
+      "Diode",
+      "Drošinātājs",
+      "Gaismas diode (LED)",
+      "Kondensators",
+      "Fotorezistors (LDR)",
+      "Mikrofons",
+      "Motors",
+      "Rezistors (taisnstūra simbols)",
+      "Rezistors (zigzag simbols)",
+      "Skaļrunis",
+      "Slēdzis",
+      "Spole",
+      "Transformators",
+      "Vads",
+      "Vadu krustojums (nesavienots)",
+      "Voltmetrs",
+      "Zemējums (GND)"
+    ],
+    "a": 8,
+    "topic": "Elektrības slēgumi",
+    "answerType": "dropdown"
+  },
+  {
+    "q": "Kāds ir šis simbols?",
+    "image": "/img/elektrika/inductor.svg",
+    "opts": [
+      "Ampērmetrs",
+      "Antena",
+      "Baterija (1 elementa)",
+      "Baterija (vairāki elementi)",
+      "Barošanas avots",
+      "Buzzeris (pīkstulis)",
+      "Diode",
+      "Drošinātājs",
+      "Gaismas diode (LED)",
+      "Kondensators",
+      "Fotorezistors (LDR)",
+      "Mikrofons",
+      "Motors",
+      "Rezistors (taisnstūra simbols)",
+      "Rezistors (zigzag simbols)",
+      "Skaļrunis",
+      "Slēdzis",
+      "Spole",
+      "Transformators",
+      "Vads",
+      "Vadu krustojums (nesavienots)",
+      "Voltmetrs",
+      "Zemējums (GND)"
+    ],
+    "a": 17,
+    "topic": "Elektrības slēgumi",
+    "answerType": "dropdown"
+  },
+  {
+    "q": "Kāds ir šis simbols?",
+    "image": "/img/elektrika/power-source.svg",
+    "opts": [
+      "Ampērmetrs",
+      "Antena",
+      "Baterija (1 elementa)",
+      "Baterija (vairāki elementi)",
+      "Barošanas avots",
+      "Buzzeris (pīkstulis)",
+      "Diode",
+      "Drošinātājs",
+      "Gaismas diode (LED)",
+      "Kondensators",
+      "Fotorezistors (LDR)",
+      "Mikrofons",
+      "Motors",
+      "Rezistors (taisnstūra simbols)",
+      "Rezistors (zigzag simbols)",
+      "Skaļrunis",
+      "Slēdzis",
+      "Spole",
+      "Transformators",
+      "Vads",
+      "Vadu krustojums (nesavienots)",
+      "Voltmetrs",
+      "Zemējums (GND)"
+    ],
+    "a": 4,
+    "topic": "Elektrības slēgumi",
+    "answerType": "dropdown"
+  },
+  {
+    "q": "Kāds ir šis simbols?",
+    "image": "/img/elektrika/capacitor.svg",
+    "opts": [
+      "Ampērmetrs",
+      "Antena",
+      "Baterija (1 elementa)",
+      "Baterija (vairāki elementi)",
+      "Barošanas avots",
+      "Buzzeris (pīkstulis)",
+      "Diode",
+      "Drošinātājs",
+      "Gaismas diode (LED)",
+      "Kondensators",
+      "Fotorezistors (LDR)",
+      "Mikrofons",
+      "Motors",
+      "Rezistors (taisnstūra simbols)",
+      "Rezistors (zigzag simbols)",
+      "Skaļrunis",
+      "Slēdzis",
+      "Spole",
+      "Transformators",
+      "Vads",
+      "Vadu krustojums (nesavienots)",
+      "Voltmetrs",
+      "Zemējums (GND)"
+    ],
+    "a": 9,
+    "topic": "Elektrības slēgumi",
+    "answerType": "dropdown"
+  },
+  {
+    "q": "Kāds ir šis simbols?",
+    "image": "/img/elektrika/resistor-box.svg",
+    "opts": [
+      "Ampērmetrs",
+      "Antena",
+      "Baterija (1 elementa)",
+      "Baterija (vairāki elementi)",
+      "Barošanas avots",
+      "Buzzeris (pīkstulis)",
+      "Diode",
+      "Drošinātājs",
+      "Gaismas diode (LED)",
+      "Kondensators",
+      "Fotorezistors (LDR)",
+      "Mikrofons",
+      "Motors",
+      "Rezistors (taisnstūra simbols)",
+      "Rezistors (zigzag simbols)",
+      "Skaļrunis",
+      "Slēdzis",
+      "Spole",
+      "Transformators",
+      "Vads",
+      "Vadu krustojums (nesavienots)",
+      "Voltmetrs",
+      "Zemējums (GND)"
+    ],
+    "a": 13,
+    "topic": "Elektrības slēgumi",
+    "answerType": "dropdown"
+  },
+  {
+    "q": "Kāds ir šis simbols?",
+    "image": "/img/elektrika/wire-crossing.svg",
+    "opts": [
+      "Ampērmetrs",
+      "Antena",
+      "Baterija (1 elementa)",
+      "Baterija (vairāki elementi)",
+      "Barošanas avots",
+      "Buzzeris (pīkstulis)",
+      "Diode",
+      "Drošinātājs",
+      "Gaismas diode (LED)",
+      "Kondensators",
+      "Fotorezistors (LDR)",
+      "Mikrofons",
+      "Motors",
+      "Rezistors (taisnstūra simbols)",
+      "Rezistors (zigzag simbols)",
+      "Skaļrunis",
+      "Slēdzis",
+      "Spole",
+      "Transformators",
+      "Vads",
+      "Vadu krustojums (nesavienots)",
+      "Voltmetrs",
+      "Zemējums (GND)"
+    ],
+    "a": 20,
+    "topic": "Elektrības slēgumi",
+    "answerType": "dropdown"
+  },
+  {
+    "q": "Kura datora sastāvdaļa veic vizuālo datu apstrādi un to pārvēršanu signālā, ko saprot monitors?",
+    "opts": [
+      "Skaņas karte",
+      "Tīkla karte",
+      "Barošanas bloks",
+      "Videokarte"
+    ],
+    "a": 3,
+    "topic": "Datora komponentes"
+  },
+  {
+    "q": "Kura tīkla karte atbalsta IEEE 802.11 standartus?",
+    "opts": [
+      "Ethernet karte",
+      "Bluetooth adapteris",
+      "Wi-Fi karte",
+      "Optiskās šķiedras karte"
+    ],
+    "a": 2,
+    "topic": "Datora komponentes"
+  },
+  {
+    "q": "Kāds ir čipkopas (chipset) uzdevums mātesplatē?",
+    "opts": [
+      "Pārvaldīt datu plūsmu starp CPU, atmiņu un ierīcēm",
+      "Nodrošināt datora barošanu",
+      "Atdzesēt procesoru",
+      "Ilgtermiņā uzglabāt lietotāja failus"
+    ],
+    "a": 0,
+    "topic": "Datora komponentes"
+  },
+  {
+    "q": "Kura datora komponente kalpo kā 'ligzda' vai pamatne centrālajam procesoram?",
+    "opts": [
+      "Barošanas blokā",
+      "Sistēmblokā, uz pamatplates",
+      "Monitorā, aiz ekrāna",
+      "Videokartē"
+    ],
+    "a": 1,
+    "topic": "Datora komponentes"
+  },
+  {
+    "q": "Kura no minētajām iekārtām nav izvadiekārta?",
+    "opts": [
+      "Monitors",
+      "Mikrofons",
+      "Printeris",
+      "Skaļruņi"
+    ],
+    "a": 1,
+    "topic": "Datora komponentes"
+  },
+  {
+    "q": "Kurš no šiem ir ilgtermiņa datu glabāšanas ierīce (dati saglabājas arī bez strāvas)?",
+    "opts": [
+      "RAM",
+      "Procesora kešatmiņa",
+      "SSD",
+      "Procesora reģistri"
+    ],
+    "a": 2,
+    "topic": "Datora komponentes"
+  },
+  {
+    "q": "Kurā mātesplates slotā parasti ievieto mūsdienīgu videokarti?",
+    "opts": [
+      "DIMM",
+      "SATA",
+      "PCIe x16",
+      "M.2"
+    ],
+    "a": 2,
+    "topic": "Datora komponentes"
+  },
+  {
+    "q": "Ko nozīmē procesora \"kodolu\" (cores) skaits?",
+    "opts": [
+      "Cik daudz RAM moduļu var pievienot",
+      "Cik neatkarīgu apstrādes vienību ir procesorā, kas var strādāt paralēli",
+      "Cik ventilatoru ir procesora dzesētājā",
+      "Cik USB portu atbalsta procesors"
+    ],
+    "a": 1,
+    "topic": "Datora komponentes"
+  },
+  {
+    "q": "Kāda ir lieldatora (mainframe) galvenā priekšrocība?",
+    "opts": [
+      "Tas ir mazs un viegli pārnēsājams",
+      "Tam nav nepieciešama elektroapgāde",
+      "Tas ir lētākais datoru veids",
+      "To var izmantot vairāki tūkstoši lietotāju vienlaicīgi"
+    ],
+    "a": 3,
+    "topic": "Datora komponentes"
+  },
+  {
+    "q": "Kura komponente ļauj datoram pieslēgties vadu lokālajam tīklam?",
+    "opts": [
+      "Skaņas karte",
+      "Tīkla karte (NIC) ar RJ45 portu",
+      "Videokarte",
+      "Barošanas bloks"
+    ],
+    "a": 1,
+    "topic": "Datora komponentes"
+  },
+  {
+    "q": "Kura no minētajām iekšējām atmiņām ir energoatkarīga?",
+    "opts": [
+      "Brīvpiekļuves (RAM)",
+      "Lasāmatmiņa (ROM)",
+      "Zibatmiņa (Flash)",
+      "Cietvielu disks (SSD)"
+    ],
+    "a": 0,
+    "topic": "Datora komponentes"
+  },
+  {
+    "q": "Kas ir BIOS/UEFI?",
+    "opts": [
+      "Mātesplates programmaparatūra, kas inicializē aparatūru un palaiž operētājsistēmu",
+      "Operētājsistēmas veids",
+      "Videokartes draiveris",
+      "Datora korpusa standarts"
+    ],
+    "a": 0,
+    "topic": "Datora komponentes"
+  },
+  {
+    "q": "Kas ir VRAM?",
+    "opts": [
+      "Videokartes atmiņa grafikas datu glabāšanai",
+      "Virtuālā atmiņa uz cietā diska",
+      "Mātesplates BIOS atmiņa",
+      "Barošanas bloka kondensatori"
+    ],
+    "a": 0,
+    "topic": "Datora komponentes"
+  },
+  {
+    "q": "Ar ko SSD disks galvenokārt atšķiras no klasiskā HDD cietā diska?",
+    "opts": [
+      "SSD glabā datus zibatmiņā bez kustīgām daļām, tāpēc ir daudz ātrāks",
+      "SSD izmanto rotējošus magnētiskus diskus",
+      "SSD dati pazūd pēc datora izslēgšanas",
+      "SSD var pievienot tikai ar USB kabeli"
+    ],
+    "a": 0,
+    "topic": "Datora komponentes"
+  },
+  {
+    "q": "Kura diska tips nepieļauj datu pārrakstīšanu pēc pirmreizējās ierakstīšanas?",
+    "opts": [
+      "CD-ROM",
+      "CD-RW",
+      "DVD-RW",
+      "SSD"
+    ],
+    "a": 0,
+    "topic": "Datora komponentes"
+  },
+  {
+    "q": "Ko nozīmē procesora ligzda (socket), piemēram, AM5 vai LGA1700?",
+    "opts": [
+      "Barošanas savienotāja veidu",
+      "Fizisko savienojuma standartu starp procesoru un mātesplati — procesoram un plates ligzdai jāsakrīt",
+      "Korpusa izmēru",
+      "Procesora ventilatora izmēru"
+    ],
+    "a": 1,
+    "topic": "Datora komponentes"
+  },
+  {
+    "q": "Kura no minētajām iekārtām nav ievadiekārta?",
+    "opts": [
+      "Tastatūra",
+      "Pele",
+      "Skeneris",
+      "Austiņas"
+    ],
+    "a": 3,
+    "topic": "Datora komponentes"
+  },
+  {
+    "q": "Kam paredzēta termopasta, ko uzklāj starp procesoru un dzesētāju?",
+    "opts": [
+      "Lai procesoru pielīmētu pie mātesplates",
+      "Lai elektriski izolētu procesoru",
+      "Lai samazinātu procesora energopatēriņu",
+      "Lai aizpildītu mikroskopiskas spraugas un uzlabotu siltuma pārnesi"
+    ],
+    "a": 3,
+    "topic": "Datora komponentes"
+  },
+  {
+    "q": "Kāds ir standarta pilna izmēra mātesplates formāts (form factor) galda datoriem?",
+    "opts": [
+      "ATX",
+      "SATA",
+      "PCIe",
+      "NVMe"
+    ],
+    "a": 0,
+    "topic": "Datora komponentes"
+  }
+]

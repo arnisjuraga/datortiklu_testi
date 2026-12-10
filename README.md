@@ -40,6 +40,16 @@ attēls parādās virs jautājuma teksta gan testa lapā, gan atbilžu apskatē.
 sarakstu kā meklējamu lauku, nevis pogas. Skat. `data/elektrika.json` un
 `public/img/elektrika/*.svg` piemēram (vājstrāvas komponenšu simboli).
 
+### Jaukts tests ("Sesija")
+
+`data/sesija.json` ir fiksēts 45 jautājumu komplekts, kas vienreiz nejauši
+izvēlēts no visu pārējo testu jautājumiem. Visiem pildītājiem jautājumi ir
+vienādi, atšķiras tikai to secība. Tā ir kopija: ja maina avota testus,
+Sesija nemainās. Jautājumiem var būt papildu lauki `"topic"` (tēmas
+nosaukums, redzams virs jautājuma un atbilžu apskatē) un `"answerType"`
+(piem. `"dropdown"` elektrības simboliem), kas aizstāj testa kopējo
+`answerType`.
+
 ## Konti un pieslēgšanās
 
 - Reģistrācijā jānorāda vārds, uzvārds, e-pasts (tas ir arī lietotājvārds) un

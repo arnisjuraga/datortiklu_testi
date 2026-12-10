@@ -125,7 +125,8 @@ function refreshScoreReadout() {
 function renderQuestion() {
   const item = QUESTIONS[current];
   qNum.textContent = `JAUTĀJUMS ${String(current + 1).padStart(2, '0')}/${QUESTIONS.length}`;
-  qCat.textContent = mode === 'kontroldarbs' ? 'KONTROLDARBS' : 'MĀCĪŠANĀS';
+  const modeLabel = mode === 'kontroldarbs' ? 'KONTROLDARBS' : 'MĀCĪŠANĀS';
+  qCat.textContent = item.topic ? `${item.topic.toUpperCase()} · ${modeLabel}` : modeLabel;
   qText.textContent = item.q;
 
   if (item.image) {
@@ -135,7 +136,7 @@ function renderQuestion() {
     qImgWrap.hidden = true;
   }
 
-  if (answerType === 'dropdown') {
+  if ((item.answerType || answerType) === 'dropdown') {
     optsEl.hidden = true;
     comboWrap.hidden = false;
     renderCombo(item, selected[current]);
@@ -284,6 +285,7 @@ async function submitResult() {
     correct: q.a,
     selected: selected[i],
     image: q.image || null,
+    topic: q.topic || null,
   }));
   const { ok, status, data } = await apiPost('/api/results', {
     testId,

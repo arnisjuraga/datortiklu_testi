@@ -17,5 +17,11 @@
     "title": "Datora komponentes",
     "description": "Procesors, mātesplate, RAM, SSD/HDD, videokarte, barošanas bloks un to savienotāji.",
     "file": "datora-komponentes.json"
+  },
+  {
+    "id": "sesija",
+    "title": "Sesija",
+    "description": "Jautājumi no visām tēmām — visiem pildītājiem vienādi.",
+    "file": "sesija.json"
   }
 ]
